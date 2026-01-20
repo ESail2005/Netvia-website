@@ -1,41 +1,36 @@
-# netvia.ca (Wix-to-static rebuild)
+# netvia.ca (static rebuild)
 
-Rebuild of **netvia.ca** to replace Wix hosting and reduce recurring costs.  
-This repo contains the website for **NSA NetMedia Inc.** (Home / About / Solutions / Tools / Contact).
+Static HTML/CSS rebuild of **netvia.ca** for **NSA NetMedia Inc.** (Home / About / Solutions / Tools / Contact).
 
-## Goals
+## Project Layout
 
-- Reduce hosting/platform fees (move off Wix)
-- Faster load times + better SEO fundamentals
-- Simple content updates (text/images) with a clean repo workflow
+- `index.html`: Home page
+- `about.html`: About page
+- `solutions.html`: Solutions page
+- `tools.html`: Tools page
+- `contact.html`: Contact page (static form)
+- `styles.css`: Shared styles and theme
+- `*-source.html` + `*.json`: Wix/source extraction artifacts (optional, not used by the site)
 
-## Tech Stack
+## Run Locally
 
-- [Fill in: HTML/CSS/JS | Astro | Next.js | etc.]
-- Node.js: [version if relevant]
-- Package manager: [npm/pnpm/yarn]
-
-## Pages / Content
-
-- Home
-- About
-- Solutions
-- Tools
-- Contact (includes a form)
-
-## Local Development
-
-### Prerequisites
-
-- Node.js [version] (if applicable)
-
-### Run locally
+- Open `index.html` in a browser
+- Optional local server:
 
 ```bash
-# install dependencies (if applicable)
-npm install
-
-# start dev server
-npm run dev
-
+python3 -m http.server 8080
 ```
+
+Then visit `http://localhost:8080`.
+
+## Contact Form
+
+The form is static only (no backend). Hook it to a service if you want submissions.
+
+## Styling
+
+Single stylesheet in `styles.css` with a dark theme, purple gradients, and IBM Plex fonts.
+
+## Deploy
+
+Upload the HTML/CSS files to any static host (Netlify, Vercel, Cloudflare Pages, etc.).
