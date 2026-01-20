@@ -1,11 +1,12 @@
 :root {
   --bg: #0b0f1a;
-  --bg-2: #11182a;
+  --bg-2: #0d1320;
   --ink: #e6ebf5;
   --muted: #a0acc3;
   --accent: #8b5cf6;
   --accent-2: #a78bfa;
   --accent-3: #c4b5fd;
+  --orb: rgba(92, 70, 150, 0.28);
   --line: rgba(230, 235, 245, 0.16);
   --panel: rgba(18, 24, 40, 0.92);
   --shadow: 0 28px 70px rgba(8, 10, 18, 0.65);
@@ -22,8 +23,8 @@ body {
   font-family: "IBM Plex Sans", sans-serif;
   background-color: var(--bg);
   background-image:
-    radial-gradient(900px 520px at 12% -10%, rgba(139, 92, 246, 0.22), transparent 60%),
-    radial-gradient(700px 520px at 92% 0%, rgba(167, 139, 250, 0.2), transparent 60%),
+    radial-gradient(900px 520px at 12% -10%, var(--orb), transparent 60%),
+    radial-gradient(700px 520px at 92% 0%, var(--orb), transparent 60%),
     linear-gradient(180deg, rgba(11, 15, 26, 0.25), rgba(11, 15, 26, 0));
 }
 
@@ -42,8 +43,8 @@ body {
   width: 62vw;
   height: 62vw;
   background:
-    radial-gradient(circle, rgba(139, 92, 246, 0.26) 0%, transparent 64%),
-    radial-gradient(circle, rgba(167, 139, 250, 0.2) 0%, transparent 70%);
+    radial-gradient(circle, var(--orb) 0%, transparent 64%),
+    radial-gradient(circle, var(--orb) 0%, transparent 70%);
   transform: rotate(-12deg);
   z-index: 0;
 }
@@ -55,7 +56,7 @@ body {
   left: -15%;
   width: 55vw;
   height: 55vw;
-  background: radial-gradient(circle, rgba(196, 181, 253, 0.22) 0%, transparent 70%);
+  background: radial-gradient(circle, var(--orb) 0%, transparent 70%);
   z-index: 0;
 }
 
@@ -248,7 +249,7 @@ body {
   height: 140px;
   right: -40px;
   top: -40px;
-  background: radial-gradient(circle, rgba(167, 139, 250, 0.35) 0%, transparent 70%);
+  background: radial-gradient(circle, var(--orb) 0%, transparent 70%);
 }
 
 .panel-title {
